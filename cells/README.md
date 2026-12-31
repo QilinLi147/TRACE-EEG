@@ -15,8 +15,8 @@ Names encode the direction of transfer. For example, `modma_to_mum20` trains on 
 
 Classification rates are fractions. Accuracy is (TP + TN) / N. Balanced accuracy averages the case and control recall rates. AUC measures ranking and cannot be recovered from a single confusion matrix. Channel power is expressed in percent and channel differences in percentage points. Missing interval fields on M22 reflect its single case.
 
-## Counting recurring terms
+## Selection data
 
-Classification uses all eligible early recordings. Recurrence requires two later epochs, leaving 29 of the 31 M20 recordings and all 53 MODMA, 23 M22 and 47 Gülhane recordings. Each method considers 69 contributions per person. In `selection/scores.csv`, R counts terms keeping their sign and H counts those that also support the recorded class. A counts early terms supporting that class and L counts losses among them, so H = A − L. The columns ending in `_rate` divide counts by three times the number of participants.
+The five settings use 53 participants for each MODMA test, 29 for M20, 23 for M22 and 47 for Gülhane. Two of the 31 M20 recordings lack complete later epochs. The selection tables use three terms per participant.
 
-Magnitude (`mag`) and forecast (`prob`) reserve a place for each sign when available. Fixed (`fixed`) ranks by forecast within the sign counts from magnitude. Direction (`decision` in `direction.csv`) gives an extra place to the predicted class and ranks by magnitude. The decomposition script reports both the change in early class support and the reduction in losses. In these tables forecast selection allocates two places to the predicted class in every row. Hence A equals the number of participants plus the number of correct decisions among those with later EEG. This identity depends on the observed allocation.
+In `selection/scores.csv`, `mag`, `fixed` and `prob` correspond to Magnitude, Fixed and Forecast in Table S14. The Direction comparator is stored in `selection/direction.csv`. Match rows across files by `scene` and `method`.

@@ -19,12 +19,11 @@ The synthetic fixture in `example.csv` defines eight labelled source signals and
 ## Reproduce the aggregate results
 
 ```bash
-python decompose.py cells/selection selection_counts.csv
 python -m pip install -r requirements-figures.txt
 python figures.py figures
 ```
 
-Choose a new file and a new directory for these outputs. The first command reconstructs all 15 combinations of transfer and attribution in Table S14. The second script draws Figures 3, 4, 6, 7 and S1–S4 as PDFs and editable SVGs. The two schematics and the individual case figure are outside the aggregate plots. [Table guide](cells/README.md) lists the inputs, units and denominators. The study tables cover the 23 comparators reported in the paper. These commands work without access to the original EEG.
+Use a new output directory. The script draws Figures 3, 4, 6, 7 and S1–S4 as PDFs and editable SVGs. The two schematics and the individual case figure are outside the aggregate plots. [Table guide](cells/README.md) lists the inputs, units and denominators. The study tables cover the 23 comparators reported in the paper. These commands work without access to the original EEG.
 
 ## Train and predict
 
