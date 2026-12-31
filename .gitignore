@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.npz
+*.npy
+*.mat
+*.edf
+*.csv
+!cells/**/*.csv
+!cells/*.csv
+!example.csv
+figures/
+.DS_Store

@@ -1,0 +1,16 @@
+scene,n,cases,method,shared,improved,tied,worse
+mum20_to_modma,53,24,TRACE,21,14,32,7
+mum20_to_modma,53,24,SHAP,20,15,31,7
+mum20_to_modma,53,24,IG,19,15,31,7
+mum20_month_to_modma,53,24,TRACE,35,12,40,1
+mum20_month_to_modma,53,24,SHAP,35,10,41,2
+mum20_month_to_modma,53,24,IG,36,14,37,2
+modma_to_mum20,29,25,TRACE,28,5,24,0
+modma_to_mum20,29,25,SHAP,30,4,25,0
+modma_to_mum20,29,25,IG,32,5,24,0
+modma_to_mum22,23,1,TRACE,22,3,20,0
+modma_to_mum22,23,1,SHAP,32,3,20,0
+modma_to_mum22,23,1,IG,34,3,20,0
+modma_to_gh,47,22,TRACE,56,10,31,6
+modma_to_gh,47,22,SHAP,64,7,36,4
+modma_to_gh,47,22,IG,70,8,34,5

@@ -1,0 +1,5 @@
+metric,n,ours,best,leader,wins,ties,losses
+H_Brier,47,0.28368713752772734,0.23240082673093954,half_logit_direction,3,2,51
+R_Brier,47,0.12750166039446667,0.1261008187210275,family_variance,12,1,6
+top_H,47,0.5319148936170214,0.546099290780142,marginal_raw|marginal_scaled|conditional_raw|no_shrinkage|conditional|family_variance|family_scale_posterior|conditional_location|bernoulli_direction|cross_family_noise|sample_prior_direction|dispersion|probit_fixed|oldR_newQ|transient_updatedQ|conditional_previousQ|conditional_probit|sixth|regR_probit|unit_shared|local_product,10,6,44
+top_R,47,0.9716312056737589,1.0,marginal_raw|marginal_scaled|conditional_raw|no_shrinkage|conditional|family_variance|family_scale_posterior|conditional_location|bernoulli_direction|cross_family_noise|train_fraction_direction|transient_variance|sample_prior_direction|neutral_direction|half_logit_direction|dispersion|probit_fixed|logistic_fixed|oldR_newQ|transient_updatedQ|conditional_previousQ|conditional_probit|conditional_logistic|sixth|regR_probit|regR_logistic|unit_shared|local_product,8,2,50

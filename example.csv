@@ -1,0 +1,12 @@
+split,seed,beta_uv,y
+source,310,1.0,0
+source,311,1.5,0
+source,312,1.2,0
+source,313,2.8,0
+source,314,2.1,0
+source,315,1.9,1
+source,316,3.0,1
+source,317,3.5,1
+target,410,1.4,
+target,411,2.2,
+target,412,2.9,
